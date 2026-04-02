@@ -1,0 +1,42 @@
+DATA CLEANING REPORT
+=====================
+
+1. DATASET OVERVIEW
+Original Rows: 27
+Cleaned Rows: 26
+
+2. DUPLICATES
+Duplicates Before: 1
+Duplicates After: 0
+
+3. MISSING VALUES (BEFORE CLEANING)
+name     0
+age      3
+marks    3
+city     2
+dtype: int64
+
+4. MISSING VALUES (AFTER CLEANING)
+name     0
+age      0
+marks    0
+city     0
+dtype: int64
+
+5. STATISTICS
+Mean:
+age      22.782609
+marks    81.086957
+dtype: float64
+
+Max:
+age      28.0
+marks    95.0
+dtype: float64
+
+Min:
+age      19.0
+marks    60.0
+dtype: float64
+
+Cleaning completed successfully
